@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ahmed Heggag
 
-<!--
-**ahmedheggag8-web/ahmedheggag8-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Networking student at Assiut Technological University, working toward cybersecurity.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Networking student at Assiut Technological University
+- Working toward a career in cybersecurity
+- Currently learning Git and GitHub and building my first projects
+- Interested in networks and systems
+
+## Skills
+
+Python, C, , HTML, CSS
+
+## Connect
+
+LinkedIn: https://www.linkedin.com/in/ahmed-heggag-28b113398
